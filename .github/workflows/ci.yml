@@ -34,7 +34,7 @@ jobs:
     runs-on: macos-latest
     environment: default
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Installs the swiftformat and swiftlint versions pinned in .mise.toml,
       # so CI and local runs use the same linter versions.
       - uses: jdx/mise-action@v5
@@ -49,7 +49,7 @@ jobs:
   ui-tests:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Show Xcode version
         run: xcodebuild -version
       - name: Run tests
